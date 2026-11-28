@@ -143,7 +143,7 @@ function VentureCard({ venture, onOpen, cardRef }) {
         <p>{venture.tagline || venture.desc}</p>
         {venture.founder && (
           <p className="venture-hover-founder">
-            Founder: <span>{venture.founder}</span>
+            Founded by <span>{venture.founder}</span>
           </p>
         )}
         {ventureUrl ? (

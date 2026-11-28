@@ -14,6 +14,12 @@ The site is deployed continuously from `main`, so entries are grouped by date, n
 
 ### Changed
 
+- The shared navbar is dark red on every non-home page, with a white logo and white
+  navigation links. The Home navbar remains transparent until the final spotlight scroll
+  threshold, then becomes dark red.
+- Vertically aligned the About page's Ideation, Validation and Execution steps at every
+  screen size.
+- Added the About3 member photo beside the New Member Education content.
 - Student Venture hover cards now use the brightest or darkest sampled image color,
   with white text and a white Learn more button whose text matches the hover color.
 - Standardized card surfaces across the site at 14px rounded corners and primary
@@ -38,7 +44,7 @@ The site is deployed continuously from `main`, so entries are grouped by date, n
   text on the left, with five active navigation links and social icons stacked on the
   right; removed stale links and the Apply Here Now callout.
 - Updated the Student Ventures grid to match the Founders home venture-wall style,
-  including a 3-by-3 desktop grid, 3:2 rounded tiles and average-image-color hover overlays with blurbs and
+  with responsive four-, three- and two-column layouts, 3:2 rounded tiles and average-image-color hover overlays with blurbs and
   founder names and Learn more links. Venture photos and logos fill each tile completely, with a
   fade-only hover effect. The card control is labeled “Learn more.”
 - Added a simple words-only values section to the About page for Brotherhood, Authenticity, Passion

@@ -100,9 +100,9 @@ flowchart LR
 | Route              | File                                       | What it shows                                                                        |
 | ------------------ | ------------------------------------------ | ------------------------------------------------------------------------------------ |
 | `/`                | `src/components/founders/FoundersHome.jsx` | Home: scroll-driven hero, ventures, a year at ENT, the chapter, recruitment          |
-| `/about`           | `src/components/About.jsx`                 | Our story and mission                                                                |
+| `/about`           | `src/components/About.jsx`                 | Our story, mission and new-member education                                          |
 | `/Values`          | `src/components/Values.jsx`                | Brotherhood, authenticity, passion, mentoring                                        |
-| `/studentVentures` | `src/components/StudentVentures.jsx`       | Member-founded businesses, filterable by category                                    |
+| `/studentVentures` | `src/components/StudentVentures.jsx`       | Member ventures; filterable by category, with a responsive 4/3/2-column grid         |
 | `/SBC`             | `src/components/SBC.jsx`                   | Small Business Collective, links to [sbc.entcornell.com](https://sbc.entcornell.com) |
 | `/recruitment`     | `src/components/Recruitment.jsx`           | Recruitment timeline, application rounds and FAQ                                     |
 | `/brothers`        | `src/components/Brothers.jsx`              | Executive board, members by pledge class, alumni                                     |

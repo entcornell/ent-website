@@ -36,10 +36,10 @@ export default function About() {
               <div className="about-story-text">
                 <h2>Our Story</h2>
                 <p>
-                  We were founded as a co-ed, professional organization to help students launch and
-                  maintain sustainable businesses. Through our new member education, peer mentorship
-                  and training, curated resources, and vibrant brotherhood, we strive to create a
-                  connected entrepreneurial community at Cornell University.
+                  We were founded in 2020 as a co-ed, professional organization to help students
+                  launch and maintain sustainable businesses. Through our new member education, peer
+                  mentorship and training, curated resources, and vibrant brotherhood, we strive to
+                  create a connected entrepreneurial community at Cornell University.
                 </p>
               </div>
 
@@ -49,6 +49,16 @@ export default function About() {
             </div>
           </section>
         </div>
+
+        <section className="about-values">
+          <h2 className="about-values-title">Our Values</h2>
+          <div className="about-values-list">
+            <span>Brotherhood</span>
+            <span>Authenticity</span>
+            <span>Passion</span>
+            <span>Innovation</span>
+          </div>
+        </section>
 
         {/* ===== FULL WIDTH STATS STRIP ===== */}
         <section className="about-stats">
@@ -64,8 +74,8 @@ export default function About() {
 
               <div className="about-stat">
                 <FontAwesomeIcon icon={faFileAlt} className="about-stat-icon" />
-                <div className="about-stat-num">15+</div>
-                <div className="about-stat-label">Startups</div>
+                <div className="about-stat-num">20+</div>
+                <div className="about-stat-label">eLab Startups</div>
               </div>
 
               <div className="about-stat-divider" />
@@ -79,25 +89,11 @@ export default function About() {
           </div>
         </section>
 
-        {/* ===== QUOTE (CONTAINED) ===== */}
-        <div className="about-container">
-          <section className="about-quote">
-            <h2 className="about-quote-text">“Anyone can be an entrepreneur”</h2>
-            <p className="about-quote-src">- A Quote</p>
-            <div className="about-redrule" />
-
-            <p className="about-quote-desc">
-              Entrepreneurship isn't just about pitching to VCs or launching the next million dollar
-              business, it's about looking at problems differently and not being afraid to try.
-            </p>
-          </section>
-        </div>
-
         <section className="about-journey">
           <div className="about-journey-inner">
             <div className="about-journey-grid">
               <div className="about-journey-text">
-                <h2>The Journey</h2>
+                <h2>New Member Education</h2>
                 <p>
                   Every founder's story looks different, but each path usually consists of finding a
                   spark, testing it out in the real world, and iterating until it grows. We help

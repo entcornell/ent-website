@@ -45,7 +45,7 @@ export default function Recruitment() {
   return (
     <section id="recruitment" className="fh-recruit" aria-labelledby="fh-recruit-title">
       <div className="fh-recruit-copy">
-        <p className="fh-mono fh-eyebrow">Fall {RECRUITMENT_YEAR} recruitment</p>
+        <p className="fh-mono fh-eyebrow">Spring {RECRUITMENT_YEAR} recruitment</p>
         <h2 id="fh-recruit-title" className="fh-section-title">
           Your company starts here.
         </h2>

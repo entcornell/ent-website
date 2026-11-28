@@ -14,6 +14,48 @@ The site is deployed continuously from `main`, so entries are grouped by date, n
 
 ### Changed
 
+- Student Venture hover cards now use the brightest or darkest sampled image color,
+  with white text and a white Learn more button whose text matches the hover color.
+- Standardized card surfaces across the site at 14px rounded corners and primary
+  buttons at 999px pill corners.
+- Replaced the shared ENT logo and browser emblem with the new `logo_new.svg` and
+  `emblem.svg` brand assets.
+- The new wordmark is white on the red Footer and transparent Home navbar backgrounds,
+  while remaining in its red brand color on the white shared navbar.
+- Standardized card surfaces at 6px corners and primary buttons at fully rounded
+  pill corners across the site. Button hover states lighten the red without movement.
+- Made the Ventures “Learn more” hover control off-white at rest and dark on hover.
+- Capped large section-heading sizes on the About and Founders home pages for
+  consistent typography on wide screens.
+- Made the Home hero's “missing.” use the same heading font as the surrounding text,
+  with italic styling and a new red-brown color.
+- Tightened the Home hero heading letter spacing, including the black text and italic
+  “missing.” accent.
+- Reduced the shared header wordmark slightly so the navbar feels tighter.
+- Restored horizontal padding and centering margins on the Founders home recruitment
+  section while leaving it free of vertical padding.
+- Simplified the shared Footer to the logo, Cornell registration and Equal Education
+  text on the left, with five active navigation links and social icons stacked on the
+  right; removed stale links and the Apply Here Now callout.
+- Updated the Student Ventures grid to match the Founders home venture-wall style,
+  including a 3-by-3 desktop grid, 3:2 rounded tiles and average-image-color hover overlays with blurbs and
+  founder names and Learn more links. Venture photos and logos fill each tile completely, with a
+  fade-only hover effect. The card control is labeled “Learn more.”
+- Added a simple words-only values section to the About page for Brotherhood, Authenticity, Passion
+  and Innovation.
+- The header and Footer explore links now contain only Home, About, Ventures,
+  Recruitment and Brothers.
+- The Home page navbar is transparent with white text; other pages keep the shared
+  white Brothers-page navbar style.
+- On the Home page, the transparent navbar becomes dark red when the final Hotake
+  spotlight disappears and the venture mosaic takes over.
+- The entire site now uses one shared NavBar and Footer layout, including the Founders
+  home.
+- Removed the Fall-to-Spring progress bar, season/location tags, numbered captions and
+  caption lines from the Founders home year section.
+- Rounded the Founders home venture wall tiles to match the mosaic photo frames.
+- Main section headings across the About, Brothers and Founders home pages now use black
+  text, with Montserrat and Kaisei Opti for the shared typography.
 - **README redesigned** in ENT's colors: banner, live screenshots (desktop and phone),
   diagrams of how the site works, how content flows to pages, the image pipeline and the
   path from a change to production, step-by-step guides, brand reference and
@@ -88,3 +130,4 @@ The site is deployed continuously from `main`, so entries are grouped by date, n
 ### Removed
 
 - Dead code and 49 unused images (~55 MB). README rewritten.
+- Removed the red hover state from Home venture spotlight names.
